@@ -1,0 +1,125 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.link{
+        color: white;
+        font-size: 1.2rem;
+}
+.link:hover{
+    color:#ffc451;
+}
+#navbarSupportedContent .btn{
+    color:white;
+    border:2px solid #ffc451;
+}
+#navbarSupportedContent{
+    padding: 1rem;
+}
+.navbar-brand{
+    font-size: 2rem;
+}
+.navbar-brand ::after{
+    content: . ;
+    color: #ffc451;
+}
+
+#sec2 .h1{
+    text-align: center;
+    font-size:1.5rem;
+
+}
+.head1{
+    padding-top: 12rem;
+    font-size: 2.5rem;
+    text-align: center;
+    color:white;
+}
+.head2{
+    color:white;
+    font-size: 1.5rem;
+    text-align: center;
+}
+.box{
+     height:10rem;
+     padding: 1.5rem;
+    margin-top: 3rem;
+    border: 2px solid #ffc451;
+    text-align: center;
+}
+.row{
+  
+        flex-direction:row;
+    justify-content: center;
+    align-items: center;
+}
+.card-text{
+    font-size: 1.3rem;
+    color:#ffc451;
+}
+.icon{font-size: 2rem;
+      color:#ffc451;}
+      #sec2{
+    background-image: url("images/bg-img.jpg");
+    background-repeat: no-repeat;
+   object-fit: cover;
+   background-size: cover;
+   background-position: center;
+   height: 100vh;
+}
+ .ulist{
+    line-height: 10vh;
+    list-style: none;
+}
+ .aimg{
+    height:100vh;
+    width: 50vh;
+ 
+ }
+ .carousel-inner .carousel-item{
+     height:50vh;
+     width:200vh;
+
+ }
+ .card-body .fa-solid{
+    font-size: 2rem;
+    color:#ffc451;
+ }
+ .bimg{
+        height: 170vh;
+    width: 70vh;
+ }
+ .map{
+    height:100vh;
+    object-fit: cover;
+    width:70vW;
+    padding: 20px;
+ }
+ .navbtn{
+    background-color:#ffc451;
+    border:2px solid rgb(3, 2, 2);
+    margin-left: 3rem;
+ }
+ 
+
+
+
+@media screen  and (max-width:768px) {
+    #sec2{height:100%;}
+     .aimg{
+    height: 100vh;
+    width: 90vw;
+    }
+    .carousel-inner .carousel-item{
+        height:50vh;
+        width:100vw;
+
+    }
+  .bimg {
+    height: 149vh;
+    width: 90vw;
+   }
+   .map{width:100vw;}
+} 
+
